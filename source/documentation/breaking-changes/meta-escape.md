@@ -58,7 +58,7 @@ passed as keyword to functions or mixins using the `foo($map...)` syntax.
 
 {% compatibility 'dart: "1.109.0"', 'libsass: false', 'ruby: false' %}{% endcompatibility %}
 
-Starting in Sass 1.109.0, we'll emit deprecation warnings when passing in risky
+Starting in 1.109.0, Sass emits deprecation warnings when passing in risky
 strings to `sass:meta` and as keyword arguments. If you only use CSS identifiers
 without escapes, whether or not they come from quoted strings, you won't see any
 warnings. If they have escapes, you'll only see warnings if the strings are
@@ -73,14 +73,13 @@ future.
 
 {% compatibility 'dart: "2.0.0"', 'libsass: false', 'ruby: false' %}{% endcompatibility %}
 
-In Dart Sass 2.0.0, we'll introduce one small breaking change: Sass functions
-and features that *return* identifier names will always return them in unquoted,
-canonical form. This includes map keys from functions like
-[`meta.module-functions()`] as well as map keys in argument lists captured via
-`$args...`.
+Starting in 2.0.0, Sass functions and features that *return* identifier names
+always return them in unquoted, canonical form. This includes map keys from
+functions like [`meta.module-functions()`] as well as map keys in argument lists
+captured via `$args...`.
 
 In order to give users affected by the broader change time to migrate, no other
-changes will be applied in Dart Sass 2.0.0.
+changes have been applied in Dart Sass 2.0.0.
 
 ### Phase 3
 
