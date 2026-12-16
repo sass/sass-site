@@ -298,7 +298,7 @@ language. And of course, you can always call [plain CSS functions][] (even ones
 with [weird syntax][]).
 
 [core library]: /documentation/modules
-[custom functions]: /documentation/js-api/interfaces/LegacySharedOptions#functions
+[custom functions]: /documentation/js-api/interfaces/Options/#functions
 [plain CSS functions]: #plain-css-functions
 [weird syntax]: /documentation/syntax/special-functions
 
