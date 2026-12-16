@@ -411,7 +411,7 @@ rendered as-is. It can even be [extended][]!
   importers][] will incorrectly apply to plain-CSS `@import` rules, making it
   possible for those rules to load Sass files.
 
-  [custom importers]: /documentation/js-api/interfaces/LegacySharedOptions#importer
+  [custom importers]: /documentation/js-api/interfaces/Options/#importers
 {% endcompatibility %}
 
 Because `@import` is also defined in CSS, Sass needs a way of compiling plain
