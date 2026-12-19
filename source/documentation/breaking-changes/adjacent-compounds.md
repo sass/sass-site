@@ -1,12 +1,12 @@
 ---
 title: 'Breaking Change: Adjacent Compound Selectors'
 introduction: >
-  As of Dart Sass 2.0.0, it's an error to have two
+  As of Dart Sass 2.3.0, it's an error to have two
   [compound selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors/Selector_structure#compound_selector)
   that aren't separated by whitespace, like `[id]a`.
 ---
 
-{% compatibility 'dart: "2.0.0"', 'libsass: false', 'ruby: false' %}{% endcompatibility %}
+{% compatibility 'dart: "2.3.0"', 'libsass: false', 'ruby: false' %}{% endcompatibility %}
 
 Selectors written this way aren't allowed in CSS because it's not clear whether
 they're intended to be the same as (for example) `a[id]` or `[id] a`. Sass now
@@ -22,6 +22,12 @@ error.
   [id]a
     color: red
 {% endcodeExample %}
+
+{% headsUp %}
+  This change was announced as part of Dart Sass 2.0.0, and was intended to land
+  then, but due to an oversight it was delayed until 2.3.0 which was released
+  later the same week.
+{% endheadsUp %}
 
 ## Historical Behavior
 
