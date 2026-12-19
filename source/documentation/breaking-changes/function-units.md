@@ -96,9 +96,10 @@ interpreted.
 
 {% compatibility 'dart: "2.0.0"', 'libsass: false', 'ruby: false' %}{% endcompatibility %}
 
-When specifying an HSL color's saturation and lightness, CSS only allows `%`
-units. Even unitless numbers aren't allowed (unlike for the hue). Sass now
-matches this behavior and throws an error for numbers without the unit `%`.
+When specifying an HSL color's saturation and lightness in the comma-separated
+`hsl($hue, saturation, $lightness)` syntax, CSS only allows `%` units. Even
+unitless numbers aren't allowed (unlike for the hue). Sass now matches this
+behavior and throws an error for numbers without the unit `%`.
 
 {% codeExample 'function-units-saturation' %}
   .sidebar {
@@ -108,6 +109,13 @@ matches this behavior and throws an error for numbers without the unit `%`.
   .sidebar
     background-color: hsl(0, 50, 50%)
 {% endcodeExample %}
+
+{% headsUp %}
+  Sass versions between 2.0.0 and 2.2.0 incorrectly disallowed unitless numbers
+  for *all* saturation and lightness channel values, as well as for whiteness
+  and blackness channel values for HWB colors. This behavior was
+  unintentionally incompatible with CSS and was removed in Dart Sass 2.2.0.
+{% endheadsUp %}
 
 ### Historical Behavior
 
